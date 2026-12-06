@@ -1,0 +1,134 @@
+
+Welcome to the Password Generator!
+It makes strong passwords with Python's secure `secrets` module.
+
+==================================================
+  PASSWORD GENERATOR  —  Mirza Zubair
+  Strong passwords, made in your terminal
+==================================================
+  1. Generate one password
+  2. Generate several passwords
+  3. Check my password's strength
+  4. What makes a password strong?
+  0. Exit
+--------------------------------------------------
+Your choice (0-4): 
+--- Generate one password ---
+
+What should the password contain?
+  Lowercase letters (a-z) (Y/n):   UPPERCASE letters (A-Z) (Y/n):   Digits (0-9) (Y/n):   Symbols (! @ # $ ...) (Y/n):   Exclude confusing characters (l, 1, I, O, 0) (y/N):   Length [16]: 
+  Password:  >o>D0bI?Sl+A=;Ib
+  Length: 16 characters | Character set: 88 possible characters
+  Strength: Very Strong (103.4 bits of entropy) [####################]
+
+  Save this password to passwords.txt? (y/N): 
+==================================================
+  PASSWORD GENERATOR  —  Mirza Zubair
+  Strong passwords, made in your terminal
+==================================================
+  1. Generate one password
+  2. Generate several passwords
+  3. Check my password's strength
+  4. What makes a password strong?
+  0. Exit
+--------------------------------------------------
+Your choice (0-4): 
+--- Generate several passwords ---
+
+What should the password contain?
+  Lowercase letters (a-z) (Y/n):   UPPERCASE letters (A-Z) (Y/n):   Digits (0-9) (Y/n):   Symbols (! @ # $ ...) (Y/n):   Exclude confusing characters (l, 1, I, O, 0) (y/N):   Length [16]:   How many passwords [5]: 
+  1. AQ}1#Qtxb8T9IHzl
+  2. dSDBC[NML-]=3tJ7
+  3. 4wVbm1$I_8,.TFwP
+  4. Ug}Z@C({{s9+*6sh
+  5. $[_3ciNbSJi@00V@
+
+  Each one: Very Strong (103.4 bits of entropy)
+
+  Save these passwords to passwords.txt? (y/N): 
+==================================================
+  PASSWORD GENERATOR  —  Mirza Zubair
+  Strong passwords, made in your terminal
+==================================================
+  1. Generate one password
+  2. Generate several passwords
+  3. Check my password's strength
+  4. What makes a password strong?
+  0. Exit
+--------------------------------------------------
+Your choice (0-4): 
+--- Check my password's strength ---
+  (Typed passwords are NOT saved anywhere.)
+  Type the password to check: 
+  Length: 6 characters
+  Uses: lowercase letters, digits
+  Character set an attacker must try: 36 characters
+  Strength: Weak (31.0 bits) [######--------------]
+  Tips:
+    - Make it at least 8 characters long — 12 or more is much better.
+    - Add some UPPERCASE letters (A-Z).
+    - Add some symbols (! @ # $ ...).
+
+==================================================
+  PASSWORD GENERATOR  —  Mirza Zubair
+  Strong passwords, made in your terminal
+==================================================
+  1. Generate one password
+  2. Generate several passwords
+  3. Check my password's strength
+  4. What makes a password strong?
+  0. Exit
+--------------------------------------------------
+Your choice (0-4): 
+  --- What makes a password strong? ---
+  A password's strength is its ENTROPY — how many guesses an
+  attacker needs on average. It depends on TWO things:
+
+    1. LENGTH — every extra character multiplies the guesses.
+       A 16-character password is far stronger than an 8-character
+       one, even with the same character types.
+
+    2. CHARACTER SET — more kinds of characters = more guesses.
+       Lowercase only: 26 possibilities per character.
+       Lower + UPPER + digits + symbols: 88 per character.
+
+  Examples (same length, different sets):
+    12 lowercase letters only  ->  56.4 bits  (Fair)
+    12 letters + digits        ->  71.5 bits  (Good)
+    12 letters + digits + symbols -> 77.5 bits (Good)
+    16 letters + digits + symbols -> 103.4 bits (Very Strong)
+
+  Rules that matter more than cleverness:
+    - Use a DIFFERENT password for every site. If one leaks,
+      the others stay safe.
+    - Never reuse your email password anywhere else.
+    - Length beats tricks: "correct horse battery staple"
+      (4 random words) is stronger than "P@ssw0rd!".
+    - A password manager remembers them for you — you only
+      remember one master password.
+    
+
+==================================================
+  PASSWORD GENERATOR  —  Mirza Zubair
+  Strong passwords, made in your terminal
+==================================================
+  1. Generate one password
+  2. Generate several passwords
+  3. Check my password's strength
+  4. What makes a password strong?
+  0. Exit
+--------------------------------------------------
+Your choice (0-4):   Please choose 0, 1, 2, 3 or 4.
+
+==================================================
+  PASSWORD GENERATOR  —  Mirza Zubair
+  Strong passwords, made in your terminal
+==================================================
+  1. Generate one password
+  2. Generate several passwords
+  3. Check my password's strength
+  4. What makes a password strong?
+  0. Exit
+--------------------------------------------------
+Your choice (0-4): 
+Goodbye — stay safe, and never share your passwords!
